@@ -1,63 +1,66 @@
-# Network Engineer Portfolio
+# CCNA 200-301 Study Labs and Notes
 
-Welcome to my Network Engineer Portfolio! This portfolio showcases my skills, certifications, and practical experience in the field of network engineering. Below is a summary of my key certifications and practice methodologies.
+My networking study archive for CCNA preparation, with Cisco Packet Tracer activities, command notes, reference materials, and course-completion certificates.
 
-### Certifications:
+Start with the [lab index](labs/README.md), browse the [study materials](docs/README.md), or view the [course-completion records](certs/README.md).
 
-1. **Prep CCNA Routing and Switching**
-   ![CCNA Certificate](networkCert/PrepCisco.jpg)
+## Repository structure
 
-   - **Issued By:** ITcert
-   - **Date:** November 18, 2022
-   - **Description:** This certification validates my ability to install, configure, operate, and troubleshoot medium-size routed and switched networks. It also includes the implementation and verification of connections to remote sites in a WAN.
+```text
+.
+├── labs/
+│   ├── 01-router-interfaces/ … 12-nat-ipv4/
+│   ├── optional/           # DHCPv4, Layer 3 switching, and HSRP
+│   └── topology/           # Standalone Packet Tracer project
+├── docs/
+│   ├── notes/              # Existing command and networking notes
+│   ├── reference/cisco/    # ENSA, SRWE, and a skills assessment
+│   ├── workbooks/          # Subnetting and VLSM exercises
+│   ├── lab-writeup-template.md
+│   └── file-migration.md
+└── certs/
+    ├── networking/         # ITcert CCNA preparation course
+    └── cloud/              # AWS Academy and Udemy course records
+```
 
-## Cisco Packet Tracer Labs and Study Materials
-This repository contains various Cisco Packet Tracer labs and study materials for networking enthusiasts and students. These resources cover a range of topics from basic router configuration to advanced VLAN setups and HSRP configurations.
+## Topics included
 
-### Packet Tracer Lab Files:
+| Area | Activities |
+| --- | --- |
+| Router interfaces and addressing | Lab 01 |
+| VLANs, trunks, and inter-VLAN routing | Labs 02–04; optional Layer 3 switching |
+| EtherChannel | Lab 05 |
+| IPv4 and IPv6 static and default routing | Lab 06 |
+| Single-area OSPFv2 | Labs 07–08 |
+| Standard and extended IPv4 ACLs | Labs 09–11 |
+| IPv4 NAT | Lab 12 |
+| Address assignment and gateway redundancy | Optional DHCPv4 and HSRP |
+| Subnetting and VLSM | Study workbooks |
 
-- **(Optional) Packet Tracer - Configure DHCPv4.pka**
-- **(Optional) Packet Tracer - Configure Layer 3 Switching and Inter-VLAN Routing.pka**
-- **(Optional) Packet Tracer - HSRP Configuration Guide.pka**
-- **01 Packet Tracer - Configure Router Interfaces.pka**
-- **02 Packet Tracer - VLAN Configuration.pka**
-- **03 Packet Tracer - Configure Trunks.pka**
-- **04 Packet Tracer - Configure Router-on-a-Stick Inter-VLAN Routing.pka**
-- **05 Packet Tracer - Configure EtherChannel.pka**
-- **06 Packet Tracer - Configure IPv4 and IPv6 Static and Default Routes.pka**
-- **07 Packet Tracer - Modify Single-Area OSPFv2.pka**
-- **08 Packet Tracer - Single-Area OSPFv2 Configuration.pka**
-- **09 Packet Tracer - Configure and Modify Standard IPv4 ACLs.pka**
-- **10 Packet Tracer - Configure Extended IPv4 ACLs - Scenario 1.pka**
-- **11 Packet Tracer - Configure Extended IPv4 ACLs - Scenario 2.pka**
-- **12 Packet Tracer - Configure NAT for IPv4.pka**
+The [lab index](labs/README.md) links to each activity and its guide. This collection contains selected study materials; it is not a complete exam syllabus.
 
-### Study Materials:
+## How to use
 
-- **ENSA_Module_1.pdf**
-- **ENSA_Module_2.pdf**
-- **ENSA_Module_3.pdf**
-- **ENSA_Module_4.pdf**
-- **ENSA_Module_5.pdf**
-- **SRWE_Module_1.pdf**
-- **SRWE_Module_2.pdf**
-- **SRWE_Module_3.pdf**
-- **SRWE_Module_4.pdf**
-- **SRWE_Module_5.pdf**
-- **SRWE_Module_6.pdf**
-- **SRWE_Module_9.pdf**
-- **SRWE_Module_14.pdf**
-- **SRWE_Module_15.pdf**
-- **IP Subnetting Workbook (Self Study).pdf**
-- **VLSM Workbook (Self Study).pdf**
-- **cisco.pdf**
-- **ciscoRouter3.pdf**
-- **ciscoRouterPreparr.pdf**
-- **topolory.pkt**
+1. Install Cisco Packet Tracer through [Cisco Networking Academy](https://www.netacad.com/courses/packet-tracer).
+2. Clone or download this repository, then choose an activity from the [lab index](labs/README.md).
+3. Open the activity's `.pka` file in Packet Tracer and follow its embedded instructions. Open the standalone `.pkt` file to inspect the topology project.
+4. Use the [study materials index](docs/README.md) to find related notes and references.
+5. Record your configuration, verification results, and troubleshooting with the [lab write-up template](docs/lab-writeup-template.md).
 
-### How to Use
+## Reviewable lab evidence
 
-1. Download and install [Cisco Packet Tracer](https://www.netacad.com/courses/packet-tracer).
-2. Clone or download this repository to your local machine.
-3. Open the `.pka` files with Cisco Packet Tracer to start the labs.
-4. Refer to the PDF documents for study materials and additional instructions.
+The existing [command notes PDF](docs/notes/lab-command-notes.pdf) contains lab command sequences. Each activity folder includes a study goal and suggested checks. Separate device configuration exports and recorded test results have not yet been added to those folders.
+
+For a completed lab write-up, add a topology image, device configurations, expected and observed test results, and a short explanation of any problems solved. The template provides a consistent format for these additions.
+
+## Course completion
+
+**Prep CCNA Routing and Switching — ITcert, November 18, 2022.** This is a certificate of completion for a CCNA preparation course. It documents completion of that training; it is not the Cisco CCNA certification.
+
+[View the ITcert certificate](certs/networking/itcert-ccna-prep.jpg) or [browse all course-completion records](certs/README.md).
+
+## Sources and file locations
+
+The collection includes third-party course materials. See the [source and usage notes](docs/README.md#sources-and-usage) for context.
+
+Files have been grouped and renamed for easier navigation. The [file migration map](docs/file-migration.md) lists every previous and current location.
