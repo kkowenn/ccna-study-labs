@@ -49,10 +49,7 @@ The [lab index](labs/README.md) links to each activity and its guide. This colle
 
 ## Lab results
 
-All 12 core labs include screenshots of their topology and captured device output. Expand the gallery and select a preview to open the lab's full results and captions.
-
-<details>
-<summary>View result screenshots for all 12 labs</summary>
+All 12 core labs include screenshots of their topology and captured device output. Select a preview below to open the lab's full results and captions.
 
 | Labs 01–06 | Labs 07–12 |
 | --- | --- |
@@ -62,8 +59,6 @@ All 12 core labs include screenshots of their topology and captured device outpu
 | **[04 — Router-on-a-stick](labs/04-router-on-a-stick/README.md#result-screenshots)**<br/>[![S1 trunk and R1 subinterface verification](labs/04-router-on-a-stick/04.png)](labs/04-router-on-a-stick/README.md#result-screenshots) | **[10 — Extended ACLs: scenario 1](labs/10-extended-ipv4-acls-scenario-1/README.md#result-screenshots)**<br/>[![R1 extended ACLs, interfaces and connected routes](labs/10-extended-ipv4-acls-scenario-1/10.png)](labs/10-extended-ipv4-acls-scenario-1/README.md#result-screenshots) |
 | **[05 — EtherChannel](labs/05-etherchannel/README.md#result-screenshots)**<br/>[![S1 EtherChannel, trunk and STP verification](labs/05-etherchannel/05.png)](labs/05-etherchannel/README.md#result-screenshots) | **[11 — Extended ACLs: scenario 2](labs/11-extended-ipv4-acls-scenario-2/README.md#result-screenshots)**<br/>[![RT1 ACL rules, OSPF neighbor and remote routes](labs/11-extended-ipv4-acls-scenario-2/11.png)](labs/11-extended-ipv4-acls-scenario-2/README.md#result-screenshots) |
 | **[06 — Static and default routes](labs/06-static-and-default-routes/README.md#result-screenshots)**<br/>[![Edge_Router IPv4 and IPv6 static routes](labs/06-static-and-default-routes/06.png)](labs/06-static-and-default-routes/README.md#result-screenshots) | **[12 — IPv4 NAT and PAT](labs/12-nat-ipv4/README.md#result-screenshots)**<br/>[![R2 NAT translations, statistics and configuration](labs/12-nat-ipv4/12.png)](labs/12-nat-ipv4/README.md#result-screenshots) |
-
-</details>
 
 Each lab README describes what its screenshots demonstrate and identifies tests that remain unrecorded. Lab 09 includes additional screenshots of the ACL configuration and permitted and denied ping tests.
 
